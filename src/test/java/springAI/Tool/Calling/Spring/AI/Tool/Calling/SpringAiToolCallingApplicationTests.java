@@ -1,0 +1,13 @@
+package springAI.Tool.Calling.Spring.AI.Tool.Calling;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SpringAiToolCallingApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
