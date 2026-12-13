@@ -1,5 +1,6 @@
 package springAI.Tool.Calling.Spring.AI.service;
 
+import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import springAI.Tool.Calling.Spring.AI.entity.Order;
 import springAI.Tool.Calling.Spring.AI.entity.OrderItem;
@@ -15,6 +16,7 @@ import springAI.Tool.Calling.Spring.AI.repository.CartItemRepository;
 import springAI.Tool.Calling.Spring.AI.repository.OrderRepository;
 import springAI.Tool.Calling.Spring.AI.repository.ProductRepository;
 
+@Service
 public class OrderService {
     private final CartItemRepository cartItemRepository;
     private final OrderRepository orderRepository;
